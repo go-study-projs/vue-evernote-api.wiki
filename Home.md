@@ -9,7 +9,7 @@
    - `PATCH` 修改数据，部分修改
    - `DELETE` 删除数据
    - `PUT` 修改数据，整体替换原有数据
-3. 参数类型 / 格式，比如是 json 格式，还是 `application/json` 的数据
+3. 参数类型 / 格式，比如是 application/json格式
 4. 参数字段，及限制条件
 5. 返回成功的数据格式
 6. 返回失败的数据格式
@@ -26,7 +26,7 @@
 
 - 参数类型:`Content-Type: application/json;charset=utf-8`
 - 参数字段
-  - `username` : 用户名，长度 1 到 15 个字符，只能是字母数字下划线中文
+  - `username` : 用户名，长度3~15个字符，仅限于字母数字下划线中文
   - `password` : 密码，长度 6 到 16 个任意字符
 
 返回数据
@@ -103,7 +103,7 @@
 
 - 参数类型:`Content-Type: application/json;charset=utf-8`
 - 参数字段
-  - `username` : 用户名，长度 1 到 15 个字符，只能是字母数字下划线中文
+  - `username` : 用户名，长度3~15个字符，仅限于字母数字下划线中文
   - `password` : 密码，长度 6 到 16 个任意字符
 
 返回数据
@@ -208,7 +208,7 @@
 
 功能：修改笔记本
 
-范例: `/notebooks:/1`
+范例: `/notebooks/1`
 
 提交参数
 
@@ -350,7 +350,7 @@
 
 #### `PATCH /notes/:noteId`
 
-功能：把笔记 id 为 :noteId 的笔记放入回收站
+功能：修改笔记 id 为 :noteId 的笔记内容
 
 提交参数:
 
@@ -419,7 +419,7 @@
   - 状态码 200
   - 返回格式
 
-```js
+```javascript
 {
   "data": [
     {
